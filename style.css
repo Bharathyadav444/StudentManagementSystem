@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #243b53;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    max-width: 500px;
+    margin: 25px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #007bff;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background: #007bff;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#cancelBtn {
+    background: #6c757d;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+}
+
+.table-section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#search {
+    max-width: 350px;
+    margin-bottom: 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.edit-btn {
+    background: #28a745;
+    margin: 3px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    margin: 3px;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    form, .table-section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
